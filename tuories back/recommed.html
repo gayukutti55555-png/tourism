@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Accommodation — Kodaikanal</title>
+
+  <!-- Bootstrap 5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <style>
+    body{font-family: Arial, Helvetica, sans-serif;}
+    .nav-link.active{
+      background:#22b14c;
+      color:#fff !important;
+      border-radius:4px;
+      padding:4px 10px;
+    }
+    .hero{
+      background:url("https://images.unsplash.com/photo-1526772662000-3f88f10405ff?auto=format&fit=crop&w=1400&q=60") center/cover no-repeat;
+      color:#fff;
+      padding:90px 0;
+      text-align:center;
+    }
+    .rounded-wrap{
+      background:#f5f7fb;
+      border-radius:40px;
+      padding:40px 30px;
+      box-shadow:0 10px 30px rgba(0,0,0,.05);
+    }
+    .loc-card img{
+      border-radius:18px;
+      width:100%;
+      height:170px;
+      object-fit:cover;
+    }
+    .loc-card{
+      text-align:center;
+    }
+    footer{
+      background:#d9f3d9;
+      padding:30px 0 10px;
+      font-size:14px;
+    }
+  </style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg bg-light py-3">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="#">Kodaikanal</a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="nav">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item"><a class="nav-link" href="#">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Packages</a></li>
+        <li class="nav-item"><a class="nav-link active" href="#">Accommodation</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Transport</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Contact Us</a></li>
+      </ul>
+
+      <form class="d-flex" role="search">
+        <input class="form-control me-2" type="search" placeholder="Search">
+        <button class="btn btn-success">Search</button>
+      </form>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="container">
+    <h2 class="fw-bold">Stay Close to Nature. Stay Close to Kodaikanal Lake.</h2>
+    <p class="mt-3 mb-4">
+      Discover carefully curated cottages located around the most scenic and peaceful areas of Kodaikanal.
+    </p>
+    <button class="btn btn-success btn-lg">Nearest View Points Near Your Accommodation</button>
+  </div>
+</section>
+
+<!-- LOCATIONS -->
+<section class="py-5">
+  <div class="container">
+    <div class="rounded-wrap">
+      <h5 class="text-center mb-4">5 Kilometer Radius</h5>
+
+      <div class="row g-4 justify-content-center">
+        <div class="col-6 col-md-4 col-lg-3 loc-card">
+          <img src="https://images.unsplash.com/photo-1508264165352-258a6c4a8308?auto=format&fit=crop&w=800&q=60">
+          <p class="mt-2">Dolphin Nose</p>
+        </div>
+
+        <div class="col-6 col-md-4 col-lg-3 loc-card">
+          <img src="https://images.unsplash.com/photo-1505691723518-36a5ac3be353?auto=format&fit=crop&w=800&q=60">
+          <p class="mt-2">Honeymoon Cottage</p>
+        </div>
+
+        <div class="col-6 col-md-4 col-lg-3 loc-card">
+          <img src="https://images.unsplash.com/photo-1520975922071-a98de69f2c33?auto=format&fit=crop&w=800&q=60">
+          <p class="mt-2">Guna Caves</p>
+        </div>
+
+        <div class="col-6 col-md-4 col-lg-3 loc-card">
+          <img src="https://images.unsplash.com/photo-1519814114763-3c5af3a2a6d0?auto=format&fit=crop&w=800&q=60">
+          <p class="mt-2">Kodaikanal Lake</p>
+        </div>
+
+        <div class="col-6 col-md-4 col-lg-3 loc-card">
+          <img src="https://images.unsplash.com/photo-1469474968028-56623f02e42e?auto=format&fit=crop&w=800&q=60">
+          <p class="mt-2">Pillar Rocks</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="row gy-3">
+      <div class="col-md-4">
+        <strong>About Us</strong><br>
+        Who We Are<br>Our Mission<br>How it Works
+      </div>
+      <div class="col-md-4">
+        <strong>Contact & Social</strong><br>
+        123, South Street, Kodaikanal<br>
+        +91-9876980-688<br>
+        info@kodaicottages.com
+      </div>
+      <div class="col-md-4">
+        <strong>Follow us</strong><br>
+        🌐 👍 📸
+      </div>
+    </div>
+    <p class="text-center mt-3 mb-0">© 2025 Kodaikanal Vacations — All Rights Reserved</p>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
